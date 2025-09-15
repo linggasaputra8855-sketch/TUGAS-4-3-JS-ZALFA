@@ -1,0 +1,103 @@
+/* Reset default */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #f8f5fc; /* ungu pastel sangat muda */
+  color: #4b3b60;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #d5b7f3, #e8d9fc);
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  box-shadow: 0 4px 15px rgba(111, 66, 193, 0.2);
+}
+
+.hero h2 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* Formulir */
+.Formulir {
+  max-width: 500px;
+  background: #ffffff;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(75, 59, 96, 0.15);
+  border: 2px solid #d7bdf8;
+}
+
+.Formulir h1 {
+  color: #5a3f8c;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+/* Label dan Input */
+label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: bold;
+  color: #4b3b60;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d0b4f2;
+  border-radius: 10px;
+  background: #f6f0fb;
+  transition: 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #9c6dde;
+  outline: none;
+  background: #fff;
+}
+
+/* Tombol */
+button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #9c6dde;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #7b52c1;
+  transform: scale(1.03);
+}
+
+/* Output */
+#gatau {
+  max-width: 600px;
+  background: #ede4fa;
+  border-left: 5px solid #9c6dde;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 15px;
+  color: #4b3b60;
+  font-size: 1rem;
+  box-shadow: 0 4px 10px rgba(156, 109, 222, 0.2);
+}
